@@ -24,4 +24,4 @@ Financial model for Hindustan Unilever Ltd (NSE: HINDUNILVR), built in Excel.
 All inputs and sources are listed on the **Inputs & Sources** tab, and changes from the earlier version are on the **Update Log** tab.
 
 ## File
-`Hindustan_Unilever_FMV_updated_Dec2026.xlsx`
+`[Download the model (.xlsx)](Hindustan_Unilever_FMV_updated_Dec2026.xlsx)`
